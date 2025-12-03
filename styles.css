@@ -1,0 +1,63 @@
+#bff{
+    width:150px;
+    height:150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid pink;
+}
+h1,h2,h4{
+    text-shadow: 0px 0px 1px black;
+}
+body{
+    text-align: center;
+    font-family: 'Happy Monkey' ,cursive;
+    background-color: aqua;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    
+}
+
+h2,h4{
+    background: pink;
+}
+
+.gift-section{
+    margin-top: 50px;
+}
+.gift-hint{
+    margin-bottom: 0px;
+}
+.gift-img{
+    width: 400px;
+    height: 400px;              /* height is IMPORTANT for div */
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url("https://img.freepik.com/free-psd/birthday-colorful-present-box-design_23-2150318126.jpg?semt=ais_hybrid&w=740&q=80"); /* any static image */
+    background-size: cover;
+    background-position: center;
+}
+
+/* On hover, change to GIF */
+#gift-img-happy:hover{
+    background-image: url("https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWdwOWkxdXQ5emxybnk0Y29hZmRrdTVrMnJyZjFldm5jcDJpNW95NiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/11sBLVxNs7v6WA/giphy.gif");
+}
+#gift-img-hot:hover{
+    background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMXdtand5eW5obHc2cDNwejY2NWU3bTh1cXVjNHY0cmtsOXp4ZXI1bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3PzmBpZt0iimrcWvfV/giphy.gif");
+}
+#gift-img-genius:hover{
+    background-image:url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExb3g1djYyeTR4bTk4cDEzNjg5bmQ3aWN5bjA3NDBieXhoM3F6d3ExcCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o85xr9ZKY1wbbJXDW/giphy.gif");
+}
+#gift-img-badass:hover{
+    background-image:url("https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNjAzaHh4M251cGQ3OHFmanhnbXBtZDhheXo0MHljMnB5aDR3dnNpbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/84CRvhy2DJlwA/giphy.gif");
+}
+#gift-img-cheers{
+   
+    height: 200px;              /* height is IMPORTANT for div */
+   
+}
+#gift-img-cheers:hover{
+    background-image:url("https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2QwMjYyZTFpZHM4dWdveGk4dDB2OGtoYTUxMXFueHczODAya3J0ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/BPJmthQ3YRwD6QqcVD/giphy.gif");
+}
